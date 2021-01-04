@@ -26,4 +26,3 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
 10. Install the Android App downloaded in step 6
 
 **Enjoy**
-9. Place the `BlueBubbles MacForge Bundle` into the `Manage Plug-ins` page/tab
