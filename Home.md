@@ -10,6 +10,7 @@ If you would like to find out more, you can visit our website: https://bluebubbl
 
 * [FAQ](https://github.com/BlueBubblesApp/BlueBubbles-Server/wiki/FAQ)
 * [Contribution Guide](https://github.com/BlueBubblesApp/BlueBubbles-Server/wiki/Contribution-Guide)
+* [Private API Features](https://github.com/BlueBubblesApp/BlueBubbles-Server/wiki/Using-Private-API-Features)
 * [Disclaimers](https://github.com/BlueBubblesApp/BlueBubbles-Server/wiki/Disclaimers)
 * [Licenses](https://github.com/BlueBubblesApp/BlueBubbles-Server/wiki/Licenses)
 * [Report a Bug](https://github.com/BlueBubblesApp/BlueBubbles-Server/issues)
