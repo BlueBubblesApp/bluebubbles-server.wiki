@@ -17,10 +17,13 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
 4. Restart your macOS device/server
     * Click the Apple logo in the top menu, then click `Restart`
 5. Download MacForge from their official site: https://www.macenhance.com/macforge
-6. Download the latest BlueBubbles **Nightly** `macOS Server`, `Android App`, and `MacForce Bundle` build from the #nightly-builds in our Discord 
+6. Unzip and install the MacForge app (copy the app to your `Applications` folder as instructed)
+7. Download the latest `BlueBubbles Nightly macOS Server App`, `Android/Desktop App`, and `MacForce Bundle` build from the `#nightly-builds` channel in our Discord.
+    * Currently, these are posted by the verified developers in the #nightly-builds channel.
+    * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForce `BlueBubblesHelper.bundle` individually onto your Mac.
     * If you have not joined, you can join here: https://discord.gg/6nrGRHT
-7. Unzip the MacForce Bundle, downloaded from our Discord
-8. Open the MacForge App and head to the `Manage Plug-ins` page/tab
+8. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForce App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
+    * This will automatically install this helper plugin. To verify, you may check under the `/Library/Application Support/MacEnhance/Plugins/` directory, where you should see `BlueBubblesHelper.bundle`
 9. Start/Open the BlueBubbles macOS server
     * Make sure your have Full Disk Access and Accessibility permissions enabled for BlueBubbles
 10. Install the Android App downloaded in step 6
