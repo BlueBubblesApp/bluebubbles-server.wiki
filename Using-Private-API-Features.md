@@ -25,12 +25,12 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
     * Click the Apple logo in the top menu, then click `Restart`
 5. Download MacForge from their official site: https://www.macenhance.com/macforge
 6. Unzip and install the MacForge app (copy the app to your `Applications` folder as instructed)
-7. Download the latest `BlueBubbles Nightly macOS Server App`, `Android/Desktop App`, and `MacForce Bundle` build from the `#nightly-builds` channel in our Discord.
+7. Download the latest `BlueBubbles Nightly macOS Server App`, `Android/Desktop App`, and `MacForge Bundle` build from the `#nightly-builds` channel in our Discord.
     * Currently, these are posted by the verified developers in the `#nightly-builds` channel.
-    * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForce `BlueBubblesHelper.bundle` individually onto your Mac.
+    * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForge `BlueBubblesHelper.bundle` individually onto your Mac.
     * If you have not joined, you can join here: https://discord.gg/6nrGRHT
     * To install the macOS Server App, simply double click the `.dmg` provided in the downloaded server package, and copy the `BlueBubbles.app` into your `Applications` directory as prompted.
-8. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForce App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
+8. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForge App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
     * This will automatically install this helper plugin. To verify, you may check under the `/Library/Application Support/MacEnhance/Plugins/` directory, where you should see `BlueBubblesHelper.bundle`
 9. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
     * Follow the instructions for installation, and make sure you have `Full Disk Access` permissions enabled for BlueBubbles in your `System Preferences > Security & Privacy` settings, under the `Privacy` tab
