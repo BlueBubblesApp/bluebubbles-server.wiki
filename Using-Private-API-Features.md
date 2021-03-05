@@ -14,32 +14,35 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
 ## Instructions
 
 1. Open Terminal on your macOS device/server
-2. Run the following command (enter your password when prompted)
+2. Run the following command to disable Library Validation
     * `sudo defaults write /Library/Preferences/com.apple.security.libraryvalidation.plist DisableLibraryValidation -bool true`
-3. Next, disable `SIP` on your macOS device/server by booting into `Recovery Mode`:
-    * Restart your macOS device/server and hold down CMD+R (when it begins to boot back up) to reboot into `Recovery Mode`
-    * In `Recovery Mode`, click on `Utilities`
+        - Enter your password when prompted
+3. Run the following commands to force your Mac to reboot into recovery mode:
+    * `sudo nvram "recovery-boot-mode=unused"`
+    * `sudo reboot recovery`
+        - **WARNING**: This will instantly reboot your Mac. Save all documents before executing this command!
+4. In `Recovery Mode`, click on `Utilities`
     * Select `Terminal`
     * Type this command (and hit enter) to disable SIP: `csrutil disable`
-4. Restart your macOS device/server
+5. Restart your macOS device/server
     * Click the Apple logo in the top menu, then click `Restart`
-5. Download MacForge from their official site: https://www.macenhance.com/macforge
-6. Unzip and install the MacForge app (copy the app to your `Applications` folder as instructed)
-7. Download the latest `BlueBubbles Nightly macOS Server App`, `Android/Desktop App`, and `MacForge Bundle` build from the `#nightly-builds` channel in our Discord.
+6. Download MacForge from their official site: https://www.macenhance.com/macforge
+7. Unzip and install the MacForge app (copy the app to your `Applications` folder as instructed)
+8. Download the latest `BlueBubbles Nightly macOS Server App`, `Android/Desktop App`, and `MacForge Bundle` build from the `#nightly-builds` channel in our Discord.
     * Currently, these are posted by the verified developers in the `#nightly-builds` channel.
     * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForge `BlueBubblesHelper.bundle` individually onto your Mac.
     * If you have not joined, you can join here: https://discord.gg/6nrGRHT
     * To install the macOS Server App, simply double click the `.dmg` provided in the downloaded server package, and copy the `BlueBubbles.app` into your `Applications` directory as prompted.
-8. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForge App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
+9. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForge App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
     * This will automatically install this helper plugin. To verify, you may check under the `/Library/Application Support/MacEnhance/Plugins/` directory, where you should see `BlueBubblesHelper.bundle`
-9. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
+10. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
     * Follow the instructions for installation, and make sure you have `Full Disk Access` permissions enabled for BlueBubbles in your `System Preferences > Security & Privacy` settings, under the `Privacy` tab
-10. Start/Open the BlueBubbles macOS server
+11. Start/Open the BlueBubbles macOS server
     * Make sure your have Full Disk Access and Accessibility permissions enabled for BlueBubbles
-11. Verify that the `BlueBubblesHelper.bundle` plugin is detected and links to the `macOS Server App`.
+12. Verify that the `BlueBubblesHelper.bundle` plugin is detected and links to the `macOS Server App`.
     * You can do this by starting the macOS Server App (if you haven't already). Then navigate to the debug tab, and click the `Restart via Terminal` button.
     * If you are on Big Sur, you **will not** see this, because Big Sur is not yet supported
-12. Once the server is set up, then install the nightly Android APK that you downloaded on your Android phone in Step 7
+13. Once the server is set up, then install the nightly Android APK that you downloaded on your Android phone in Step 7
     * If everything is working correctly, you should now be able to use reactions and see typing indicators just like on the native iMessage platform.
 
 **Enjoy**
