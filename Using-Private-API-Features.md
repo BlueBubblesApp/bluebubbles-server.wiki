@@ -35,14 +35,15 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
     * To install the macOS Server App, simply double click the `.dmg` provided in the downloaded server package, and copy the `BlueBubbles.app` into your `Applications` directory as prompted.
 9. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForge App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
     * This will automatically install this helper plugin. To verify, you may check under the `/Library/Application Support/MacEnhance/Plugins/` directory, where you should see `BlueBubblesHelper.bundle`
-10. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
+10. Confirm that the BlueBubblesHelper plugin is toggled to `library`, and not `user`, within MacForge
+11. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
     * Follow the instructions for installation, and make sure you have `Full Disk Access` permissions enabled for BlueBubbles in your `System Preferences > Security & Privacy` settings, under the `Privacy` tab
-11. Start/Open the BlueBubbles macOS server
+12. Start/Open the BlueBubbles macOS server
     * Make sure your have Full Disk Access and Accessibility permissions enabled for BlueBubbles
-12. Verify that the `BlueBubblesHelper.bundle` plugin is detected and links to the `macOS Server App`.
+13. Verify that the `BlueBubblesHelper.bundle` plugin is detected and links to the `macOS Server App`.
     * You can do this by starting the macOS Server App (if you haven't already). Then navigate to the debug tab, and click the `Restart via Terminal` button.
     * If you are on Big Sur, you **will not** see this, because Big Sur is not yet supported
-13. Once the server is set up, then install the nightly Android APK that you downloaded on your Android phone in Step 7
+14. Once the server is set up, then install the nightly Android APK that you downloaded on your Android phone in Step 7
     * If everything is working correctly, you should now be able to use reactions and see typing indicators just like on the native iMessage platform.
 
 **Enjoy**
