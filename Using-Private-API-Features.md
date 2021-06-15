@@ -38,12 +38,13 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
 10. Confirm that the BlueBubblesHelper plugin is toggled to `library`, and not `user`, within MacForge
 11. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
     * Follow the instructions for installation, and make sure you have `Full Disk Access` permissions enabled for BlueBubbles in your `System Preferences > Security & Privacy` settings, under the `Privacy` tab
-12. Start/Open the BlueBubbles macOS server
+12. Start/Open the BlueBubbles macOS server & immediately disable auto-update in the settings
+    * If you are having trouble getting the Private API features working, simply reinstalling the nightly BlueBubbles MacOS Server App will fix the issues. Sometimes the app updates to a non-nightly version before you can disable updates.
     * Make sure your have Full Disk Access and Accessibility permissions enabled for BlueBubbles
 13. Verify that the `BlueBubblesHelper.bundle` plugin is detected and links to the `macOS Server App`.
     * You can do this by starting the macOS Server App (if you haven't already). Then navigate to the debug tab, and click the `Restart via Terminal` button.
     * If you are on Big Sur, you **will not** see this, because Big Sur is not yet supported
-14. Once the server is set up, then install the nightly Android APK that you downloaded on your Android phone in Step 7
+14. Once the server is set up, install the BlueBubbles Android App from the Google Play Store or the BlueBubbles Desktop App from its' corresponding GitHub Releases.
     * If everything is working correctly, you should now be able to use reactions and see typing indicators just like on the native iMessage platform.
 
 **Enjoy**
