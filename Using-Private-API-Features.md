@@ -28,8 +28,8 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
     * Click the Apple logo in the top menu, then click `Restart`
 6. Download MacForge from their official site: https://www.macenhance.com/macforge
 7. Unzip and install the MacForge app (copy the app to your `Applications` folder as instructed)
-8. Download the latest `BlueBubbles Nightly macOS Server App`, `Android/Desktop App`, and `MacForge Bundle` build from the `#nightly-builds` channel in our Discord.
-    * Currently, these are posted by the verified developers in the `#nightly-builds` channel.
+8. Download the latest `BlueBubbles Nightly macOS Server App` from the `#nightly-builds` channel in our Discord, and `MacForge Bundle` build from the `#releases` channel, also in our Discord.
+    * Currently, nightly builds are only posted by verified developers. Do not trust anyone who is not a verified developer.
     * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForge `BlueBubblesHelper.bundle` individually onto your Mac.
     * If you have not joined, you can join here: https://discord.gg/6nrGRHT
     * To install the macOS Server App, simply double click the `.dmg` provided in the downloaded server package, and copy the `BlueBubbles.app` into your `Applications` directory as prompted.
