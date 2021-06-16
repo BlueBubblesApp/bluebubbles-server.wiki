@@ -4,12 +4,17 @@ In order to get reactions, typing indicators, and other features, you must disab
 
 Due to Apple not publicly exposing the private APIs, this is the only way to get these features into our ecosystem. Unfortunately, the only other alternative is to use AppleScript (osascript). The issue with AppleScript is it is super limited in what it can do, it only exposes certain APIs, and it doesn't always have a high success rate (based on your macOS environment). In addition, Apple continues to remove AppleScript APIs, further limiting the native AppleScript features. For instance, chat creation on Big Sur no longer works due to Apple removing/changing the API.
 
-**Disclaimer**: Similar to Jailbreaking, installing MacForge _could_ put your macOS device/server at risk if you are not careful with what plugins you install into it. However, if you are careful with what you install/download, you should be safe. That said, disable `SIP`/`csrutil` at your own risk! We are not responsible for any damages caused by using MacForge and other, non-BlueBubbles plugins.
+**Disclaimer**: Similar to Jailbreaking, installing MacForge/mySIMBL _could_ put your macOS device/server at risk if you are not careful with what plugins you install into it. However, if you are careful with what you install/download, you should be safe. That said, disable `SIP`/`csrutil` at your own risk! We are not responsible for any damages caused by using MacForge/mySIMBL and other, non-BlueBubbles plugins.
 
 ## Supported macOS Operating Systems
 
 * **Minimum**: 10.13 - High Sierra
 * **Maximum**: 10.15 - Catalina
+
+In order to run the `BlueBubblesHelper.bundle`, you will need to install either MacForge or mySIMBL. To know which to install, refer to your macOS version. Details for which to choose based on your macOS version are below:
+
+* **10.12 - 10.13 ([High] Sierra)**: [mySIMBL](https://github.com/w0lfschild/mySIMBL/releases)
+* **10.14 - 10.15 (Mojave - Catalina)**: [MacForge](https://www.macenhance.com/macforge)
 
 ## Instructions
 
@@ -26,22 +31,28 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
     * Type this command (and hit enter) to disable SIP: `csrutil disable`
 5. Restart your macOS device/server
     * Click the Apple logo in the top menu, then click `Restart`
-6. Download MacForge from their official site: https://www.macenhance.com/macforge
-7. Unzip and install the MacForge app (copy the app to your `Applications` folder as instructed)
-8. Download the latest `BlueBubbles Nightly macOS Server App` from the `#nightly-builds` channel in our Discord, and `MacForge Bundle` build from the `#releases` channel, also in our Discord.
+6. Download MacForge or mySIMBL from their official site (depending on your macOS version; links above)
+7. Unzip and install the MacForge/mySIMBL app (copy the app to your `Applications` folder as instructed)
+8. Download the latest `BlueBubbles Nightly macOS Server App` from the `#nightly-builds` channel in our Discord, and `MacForge/mySIMBL Bundle` build from the `#releases` channel, also in our Discord.
     * Currently, nightly builds are only posted by verified developers. Do not trust anyone who is not a verified developer.
-    * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForge `BlueBubblesHelper.bundle` individually onto your Mac.
+    * You may need to scroll up a bit to find the downloads. You will need to download the macOS nightly server and the MacForge/mySIMBL `BlueBubblesHelper.bundle` individually onto your Mac.
     * If you have not joined, you can join here: https://discord.gg/6nrGRHT
     * To install the macOS Server App, simply double click the `.dmg` provided in the downloaded server package, and copy the `BlueBubbles.app` into your `Applications` directory as prompted.
-9. If you have not already, unzip the `BlueBubblesHelper.bundle`. Then, open the `MacForge App`, and drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
+9. If you have not already, unzip the ZIP file containing the `BlueBubblesHelper.bundle`
+10. Perform the following actions if you have installed MacForge (and not mySIMBL)
+    * Open the `MacForge App`, then drag and drop the `.bundle` file into the `Manage Plug-ins` page/tab. 
     * This will automatically install this helper plugin. To verify, you may check under the `/Library/Application Support/MacEnhance/Plugins/` directory, where you should see `BlueBubblesHelper.bundle`
-10. Confirm that the BlueBubblesHelper plugin is toggled to `library`, and not `user`, within MacForge
-11. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
+    * Confirm that the BlueBubblesHelper plugin is toggled to `library`, and not `user`, within MacForge
+11. Perform the following actions if you have installed mySIMBL (and not MacForge)
+    * Open the `mySIMBL App`, then go to the `Manage` tab
+    * Click the `+` button and select the `BlueBubblesHelper.bundle`
+    * Verify that the bundle is enabled and running
+12. If you have previously installed/were running another version of the `BlueBubbles macOS Server App`, it's best to do a fresh install. To remove any preset configurations from prior installs, delete the `bluebubbles-server` directory under `~/Library/Application Support/` (`~` indicates your home directory).
     * Follow the instructions for installation, and make sure you have `Full Disk Access` permissions enabled for BlueBubbles in your `System Preferences > Security & Privacy` settings, under the `Privacy` tab
-12. Start/Open the BlueBubbles macOS server & immediately disable auto-update in the settings
+13. Start/Open the BlueBubbles macOS server & immediately disable auto-update in the settings
     * If you are having trouble getting the Private API features working, simply reinstalling the nightly BlueBubbles MacOS Server App will fix the issues. Sometimes the app updates to a non-nightly version before you can disable updates.
     * Make sure your have Full Disk Access and Accessibility permissions enabled for BlueBubbles
-13. Verify that the `BlueBubblesHelper.bundle` plugin is detected and links to the `macOS Server App`.
+14. Verify that the `BlueBubblesHelper` is detected and links to the `macOS Server App`.
     * You can do this by starting the macOS Server App (if you haven't already). Then navigate to the debug tab, and click the `Restart via Terminal` button.
     * If you are on Big Sur, you **will not** see this, because Big Sur is not yet supported
 14. Once the server is set up, install the BlueBubbles Android App from the Google Play Store or the BlueBubbles Desktop App from its' corresponding GitHub Releases.
