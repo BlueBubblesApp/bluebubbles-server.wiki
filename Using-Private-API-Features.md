@@ -11,6 +11,8 @@ Due to Apple not publicly exposing the private APIs, this is the only way to get
 * **Minimum**: 10.13 - High Sierra
 * **Maximum**: 10.15 - Catalina
 
+## Required Software
+
 In order to run the `BlueBubblesHelper.bundle`, you will need to install either MacForge or mySIMBL. To know which to install, refer to your macOS version. Details for which to choose based on your macOS version are below:
 
 * **10.12 - 10.13 ([High] Sierra)**: [mySIMBL](https://github.com/w0lfschild/mySIMBL/releases)
