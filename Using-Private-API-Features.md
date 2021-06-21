@@ -25,6 +25,7 @@ In order to run the `BlueBubblesHelper.bundle`, you will need to install either 
     * `sudo defaults write /Library/Preferences/com.apple.security.libraryvalidation.plist DisableLibraryValidation -bool true`
         - Enter your password when prompted
 3. Run the following commands to force your Mac to reboot into recovery mode:
+    * **WARNING**: DO NOT do this if you are running dos1dude's patched High Sierra. It may temporarily brick your Mac until you reset your NVRAM/PRAM
     * `sudo nvram "recovery-boot-mode=unused"`
     * `sudo reboot recovery`
         - **WARNING**: This will instantly reboot your Mac. Save all documents before executing this command!
