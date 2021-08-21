@@ -1,5 +1,3 @@
-MacOS Docker Setup (headless)
-========================
 ## Why Docker?
 Actually this (`Docker-OSX`) is a QEMU VM running under an Arch Docker. However the setup is streamlined and just more or less copy paste than setting up VM from scratch
 ## Notes
