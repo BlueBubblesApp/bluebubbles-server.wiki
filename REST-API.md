@@ -232,3 +232,29 @@ Get the server FCM configuration.
 
 `guid`: (String) Attachment GUID
 
+Get a specific attachment by its GUID.
+
+#### Response data format:
+
+```
+{
+        "originalROWID": (Integer) ROWID on server,
+        "guid": (String) Unique GUID,
+        "height": (Integer) Attachment height,
+        "width": (Integer) Attachment width,
+        "blurhash": (String) Blurhash,
+        "uti": (String) UTI,
+        "mimeType": (String) MIME Type,
+        "transferState": (Integer) Transfer state,
+        "isOutgoing": (Boolean) Whether the attachment was sent by "me",
+        "transferName": (String) Filename,
+        "totalBytes": (Integer) Size in bytes,
+        "isSticker": (Boolean) Whether the attachment was sent as a sticker,
+        "hideAttachment": (Boolean) Whether the attachment should be hidden,
+        "metadata": {
+            "size": (Integer) Size in bytes,
+            "height": (Integer) Attachment height,
+            "width": (Integer) Attachment width
+        }
+}
+```
