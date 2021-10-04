@@ -97,6 +97,28 @@ Get various server metadata items.
 }
 ```
 
+### Server Update Check
+
+`GET` `/api/v1/server/update/check`
+
+Check for server updates.
+
+#### Response data format:
+
+```
+{
+        "available": (Boolean) Update available,
+        "metadata": {
+                 "version": (String) New update version,
+                 "release_date": (String) New update release date,
+                 "release_name": (String) New update release name,
+                 "release_notes": (String) New update release notes
+        }
+}
+```
+
+Note: `metadata` will be null when no update is available.
+
 ### Server Statistics
 
 `GET` `/api/v1/server/statistics/totals`
@@ -203,3 +225,10 @@ Get the server FCM configuration.
         "configuration_version": (String) Client configuration version
 }
 ```
+
+### Attachment Query
+
+`GET` `/api/v1/attachment/:guid`
+
+`guid`: (String) Attachment GUID
+
