@@ -44,9 +44,9 @@ All requests are returned with the basic format as below:
 
 ```
 {
-    "status": (int) Status Code,
-    "message": (String) Status Message,
-    "data": (Variable)
+    status: (int) Status Code,
+    message: (String) Status Message,
+    data: (Variable)
 }
 ```
 
@@ -54,12 +54,13 @@ Or in the case of an error:
 
 ```
 {
-    "status": (int) Status Code,
-    "message": (String) Status Message,
-    "error": {
-        "type": (String) Error Type,
-        "message": (String) Error Message
-    }
+    status: (int) Status Code,
+    message: (String) Status Message,
+    error: {
+        type: (String) Error Type,
+        error: (String) Error Message
+    },
+    data?: (any)
 }
 ```
 
