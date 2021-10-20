@@ -22,13 +22,14 @@ In order to run the `BlueBubblesHelper.bundle`, you will need to install either 
 
 If you need any additional assistance, please join our Discord server! https://discord.gg/6nrGRHT
 
+**Note:** If you are running a Virtual Machine, I highly recommend taking a snapshot of the VM while it's shutdown, before you continue
+
 1. Open Terminal on your macOS device/server
 2. Run the following command to disable Library Validation
     * `sudo defaults write /Library/Preferences/com.apple.security.libraryvalidation.plist DisableLibraryValidation -bool true`
         - Enter your password when prompted
 3. Run the following commands to force your Mac to reboot into recovery mode:
     * **WARNING**: DO NOT do this step or step 4-5 if you are running dos1dude's patched High Sierra/Mojave/Catalina. It may temporarily brick your Mac until you reset your NVRAM/PRAM
-    * `sudo nvram "recovery-boot-mode=unused"`
     * `sudo reboot recovery`
         - **WARNING**: This will instantly reboot your Mac. Save all documents before executing this command!
 4. In `Recovery Mode`, click on `Utilities`
