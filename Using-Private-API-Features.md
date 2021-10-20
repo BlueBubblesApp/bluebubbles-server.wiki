@@ -1,8 +1,22 @@
-# How to install the Private API Bundle
+# Private API Features
+
+- Send reactions
+- Send and receive typing indicators
+- Mark chats read on the server Mac
+- Create chats
+- Rename group chats
+- Add / remove participants from group chats
+- Send messages
+- Send replies (requires MacOS 11+)
+- Send message effects
+- Send message with subject
+- Update pinned chats on the server Mac (requires MacOS 11, higher versions are currently unsupported)
+
+# Installation
 
 In order to get reactions, typing indicators, and other features, you must disable MacOS extra security measures - System Integrity Protection. The reason for this is because Apple does not let us access the internal iMessage code to do things like send reactions if SIP is enabled. When disabled, we can use an app called MacForge to unlock access to these private APIs. In a way, installing MacForge is similar to Jailbreaking your iPhone and installing Cydia.
 
-**Disclaimer**: Installing MacForge/mySIMBL _could_ put your macOS device/server at risk if you are not careful with what you download or install. That said, disable `SIP at your own risk! We are not responsible for any damages or issues caused by disabling SIP or using MacForge/mySIMBL.
+**Disclaimer**: Installing MacForge/mySIMBL _could_ put your macOS device/server at risk if you are not careful with what you download or install. That said, disable SIP at your own risk! We are not responsible for any damages or issues caused by disabling SIP or using MacForge/mySIMBL.
 
 ## Supported macOS Operating Systems
 
