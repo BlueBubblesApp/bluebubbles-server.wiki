@@ -19,8 +19,6 @@
     - To invalidate any QRCodes that have been leaked or shared, you must delete and re-create your Google Firebase project and change your server password
 * **Does BlueBubbles work on Big Sur?**
     - BlueBubbles currently operates at about 90% functionality on macOS Big Sur. The only feature that does not work on Big Sur is the ability to create new chats.
-* **Can we send reactions and get typing indicators?**
-    - Not yet, but **lots of work is being done, and we will have it for you shortly**
 * **Does BlueBubbles support SMS?**
     - Currently, BlueBubbles does not support SMS, however, we do plan on adding support for it.
     - You can track the official support for it here: https://github.com/BlueBubblesApp/BlueBubbles-Android-App/issues/21
