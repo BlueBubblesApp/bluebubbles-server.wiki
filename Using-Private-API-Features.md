@@ -23,6 +23,8 @@ In order to get reactions, typing indicators, and other features, you must disab
 * **Minimum**: 10.13 (High Sierra)
 * **Maximum**: None at this time
 
+**NOTE:** Unfortunately M1 (Apple Silicon) Macs are unsupported at this time, likely until a developer can get their hands on one for more debugging. It should be possible to enable support on M1 but without the hardware for testing, it will be very difficult to debug and fix various issues.
+
 ## Required Software
 
 In order to run the bundle, you will need to install either MacForge or mySIMBL:
