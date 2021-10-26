@@ -50,8 +50,18 @@ Follow the instructions below for your specific macOS version:
         - Enter your password when prompted
 3. Run the following commands to force your Mac to reboot into recovery mode:
     * **WARNING**: *DO NOT do this step or step 4-5* if you are running dos1dude's patched High Sierra/Mojave/Catalina. It may temporarily brick your Mac until you reset your NVRAM/PRAM
-    * **WARNING**: This will instantly reboot your Mac. Save everything before executing this command!
-    * `sudo reboot recovery`
+    * If you _are not_ using VMWare, do the following:
+      - **WARNING**: This will instantly reboot your Mac. Save everything before executing this command!
+      - `sudo reboot recovery`
+    * If you _are_ using VMWare, do the following (this is to ensure you do not get stuck in a boot-loop):
+      - Shutdown your VM
+      - Choose Power on to Firmware from the Virtual Machine menu
+      - Select “Enter Setup”
+      - Boot from a file
+      - Arrow down to Recovery HD
+      - Hit enter until you can pick `boot.efi`
+      - Select `boot.efi`
+7) Hit enter
 4. When you are booted into `Recovery Mode`:
     * Click on `Utilities` in the top menu bar
     * Select `Terminal`
