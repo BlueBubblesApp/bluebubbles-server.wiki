@@ -61,7 +61,7 @@ Follow the instructions below for your specific macOS version:
       - Arrow down to Recovery HD
       - Hit enter until you can pick `boot.efi`
       - Select `boot.efi`
-7) Hit enter
+      - Hit enter
 4. When you are booted into `Recovery Mode`:
     * Click on `Utilities` in the top menu bar
     * Select `Terminal`
