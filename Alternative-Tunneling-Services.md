@@ -1,0 +1,60 @@
+# BlueBubbles with Cloudflare Tunnels
+
+## Method 1: Set up Cloudflare and BlueBubbles without a domain
+
+Pros:
+
+- Minimal setup required
+
+Cons:
+
+- Like Ngrok, the url will change per Cloudflare tunnel session
+- Lack of auto start
+- You will need to manually update the Dynamic DNS url for Cloudflare tunnel each time it changes (for now)
+
+### Steps:
+
+1. Install home-brew: https://brew.sh/  
+2. Install cloudflared by pasting the following command in the terminal: `brew install cloudflare/cloudflare/cloudflared` 
+3. Run the following command in a terminal `cloudflared tunnel --url localhost:1234`
+4. In BlueBubbles server settings set the proxy service to Dynamic DNS and input the URL given by Cloudflare in the terminal (example: `https://various-bleeding-earnings-lap.trycloudflare.com/`) 
+
+## Method 2 Setup Cloudflare and BlueBubbles with a domain (still a WIP)
+
+Pros:
+
+- Static URL, so no need to update Dynamic DNS in BlueBubbles server
+- Auto start at boot
+- You can configure a custom landing page to block unwanted connections to your server (in addition to the default one in BlueBubbles)
+
+Cons:
+
+- You need a domain to link to Cloudflare (subdomain services like DuckDNS and No-IP won't work)
+- Setup is a tad bit more complicated
+
+### Steps:
+
+***Follow the steps in method 1 as they installation will be used in method 2***
+
+#### Linking a domain to Cloudflare
+1. Sign up for a cCloudflare account at https://dash.cloudflare.com/sign-up
+2. Add a site on the portal ![image](https://user-images.githubusercontent.com/30292597/141693392-96d2261d-a584-4253-83d2-e54e0b7a254c.png)
+3. Enter your domain name (ex: example.com - do not use a subdomain ex: imessage.example.com) ![image](https://user-images.githubusercontent.com/30292597/141693431-a52e9e6c-b237-4426-8a57-058b332b4a6e.png)
+4. Click the free plan and click continue ![image](https://user-images.githubusercontent.com/30292597/141693453-8bf7d912-a4b3-44fc-8e2b-0d86f4072323.png)
+5. If you are using the domain for any other websites copy the records below (if your just using the domain for BlueBubbles you can skip this part) ![image](https://user-images.githubusercontent.com/30292597/141693551-3e8ac824-0470-451b-bf0f-df5ea47cf85f.png)
+6. Configure your domains name servers to Cloudflare (example for namecheap but works with other registrars like name.com, godaddy, etc) ![image](https://user-images.githubusercontent.com/30292597/141693587-a98f9483-3652-4a03-9bb8-1a0cf3bbf3c5.png)
+7. Wait for Cloudflare to validate your domain
+
+#### Setting up Cloudflare tunnels with your domain 
+1. In the terminal type `cloudflared tunnel create <NAME>` - replace name to the desired name of your tunnel, it can be anything
+2. Download the following config.yml template open it text edit (or other text editors) and replace the [username] with the username of your mac server and replace the [tunnel id] with your tunnel id (if your forgot it in the terminal type `cloudflared tunnel list` and it should show up
+https://raw.githubusercontent.com/Rihcus/Bluebububbles-Cloudflare-guide/main/config.yml
+3. move the config.yml file to /Users/[username]/.cloudflared 
+4. in the terminal type `cloudflared run <NAME>` and a the tunnel should up and running
+5. in bluebubbles settings set the proxy service to dynamic dns and enter your ![image](https://user-images.githubusercontent.com/30292597/141694946-e7fdbcdf-20ca-4263-9fcf-3c7358aa2fa8.png) <img width="889" alt="image" src="https://user-images.githubusercontent.com/30292597/141694988-605f28ed-6a36-4936-86b7-6077b4cf7e8f.png">
+6. Try to connect the server using the android, desktop, or web apps to see if it works
+
+#### Setting cloudflare to launch at boot (UNDER CONSTRUCTION!!!)
+
+------ Work in progress ..... ---------
+
