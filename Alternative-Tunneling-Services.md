@@ -4,20 +4,13 @@
 
 Pros:
 
-- Minimal setup required
+- Bundled into the server
 
 Cons:
 
 - Like Ngrok, the url will change per Cloudflare tunnel session
-- Lack of auto start
-- You will need to manually update the Dynamic DNS url for Cloudflare tunnel each time it changes (for now)
 
-### Steps:
-
-1. Install home-brew: https://brew.sh/  
-2. Install cloudflared by pasting the following command in the terminal: `brew install cloudflare/cloudflare/cloudflared` 
-3. Run the following command in a terminal `cloudflared tunnel --url localhost:1234`
-4. In BlueBubbles server settings set the proxy service to Dynamic DNS and input the URL given by Cloudflare in the terminal (example: `https://various-bleeding-earnings-lap.trycloudflare.com/`) 
+Simply switch the dropdown in the server settings to Cloudflare :)
 
 ## Method 2 Setup Cloudflare and BlueBubbles with a domain (still a WIP)
 
