@@ -38,6 +38,8 @@ If you need any additional assistance, please join our [Discord server](https://
 
 **Note:** If you are running a Virtual Machine, I highly recommend taking a snapshot of the VM while it's shutdown before continuing
 
+**Note 2:** Disabling SIP on an M1 machine could potentially disable the ability to run *iOS* apps on your Mac! If this is a feature you depend on, you might not want to use the Private API.
+
 Please ensure you have the latest BlueBubbles server release found [here](https://github.com/BlueBubblesApp/bluebubbles-server/releases)!
 
 Follow the instructions below for your specific macOS version:
