@@ -23,7 +23,7 @@ In order to get reactions, typing indicators, and other features, you must disab
 * **Minimum**: 10.13 (High Sierra)
 * **Maximum**: None at this time
 
-**NOTE:** Unfortunately M1 (Apple Silicon) Macs are unsupported at this time, likely until a developer can get their hands on one for more debugging. It should be possible to enable support on M1 but without the hardware for testing, it will be very difficult to debug and fix various issues.
+**NOTE:** M1 Mac support is currently in alpha, please join our Discord if you'd like to try it out!
 
 ## Required Software
 
@@ -109,10 +109,15 @@ Follow the instructions below for your specific macOS version:
 
 <details><summary><b>Physical macOS Device (Apple Hardware)</b></summary>
 
-1. Run the following commands to force your Mac to reboot into recovery mode:
+1. Run the following commands to force your Mac to reboot into recovery mode (INTEL MAC):
     * **WARNING**: This will instantly reboot your Mac. Save everything before executing these commands!
     * `sudo nvram internet-recovery-mode=RecoveryModeDisk`
     * `sudo reboot recovery`
+   
+   Do the following to force your Mac to reboot into recovery mode (APPLE SILICON MAC):
+    * Shut down the Mac normally
+    * Press and hold the power button on your Mac until you see "Loading startup options."
+    * Click Options, then click Continue, and enter the admin password if requested.
 2. When you are booted into `Recovery Mode`:
     * Click on `Utilities` in the top menu bar
     * Select `Terminal`
