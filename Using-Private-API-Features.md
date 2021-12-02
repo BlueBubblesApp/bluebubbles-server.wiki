@@ -54,6 +54,7 @@ Follow the instructions below for your specific macOS version:
     * **WARNING**: *DO NOT do this step or step 4-5* if you are running dos1dude's patched High Sierra/Mojave/Catalina. It may temporarily brick your Mac until you reset your NVRAM/PRAM
     * If you _are not_ using VMWare, do the following:
       - **WARNING**: This will instantly reboot your Mac. Save everything before executing this command!
+      - `sudo nvram recovery-boot-mode=unused`
       - `sudo reboot recovery`
     * If you _are_ using VMWare, do the following (this is to ensure you do not get stuck in a boot-loop):
       - Shutdown your VM
